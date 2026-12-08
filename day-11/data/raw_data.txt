@@ -1,0 +1,2 @@
+This is a sample raw data file.
+Created for practicing relative and absolute paths.

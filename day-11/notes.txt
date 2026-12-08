@@ -1,0 +1,3 @@
+Python Internship Day 11
+Learning Pandas and pathlib.
+Practicing file handling and CSV operations.
