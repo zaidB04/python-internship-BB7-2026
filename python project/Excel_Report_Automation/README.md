@@ -1,81 +1,107 @@
+
 # Excel Report Automation
 
-A Python project that reads employee data from an Excel workbook, checks and analyzes the data, and generates a formatted Excel report.
+A Python-based Excel automation web application built using Flask and OpenPyXL.
 
-## Technologies Used
-
-- Python 3
-- OpenPyXL
+Upload an employee Excel file and automatically generate a professional report with employee summaries, department-wise salary analysis, and charts.
 
 ## Features
 
-- Read employee data from an Excel workbook
-- Validate employee IDs, names, departments, and salaries
-- Calculate employee salary statistics
-- Summarize salary totals by department
-- Generate a formatted Excel report with a department chart
-- Export invalid employee records
+- Upload Excel files (.xlsx)
+- Automatic employee report generation
+- Employee salary summary
+- Total, average, highest and lowest salary
+- Department-wise salary analysis
+- Department salary visualization
+- Employee details dashboard
+- Download generated Excel report
+
+## Technologies Used
+
+- Python
+- Flask
+- OpenPyXL
+- HTML
+- CSS
 
 ## Project Structure
 
 ```text
 Excel_Report_Automation/
-├── data/
-│   └── sample/
-│       ├── create_sample.py
-│       └── employees.xlsx
-├── output/                     # Generated reports
+│
 ├── src/
-│   ├── add_charts.py
-│   ├── add_department_report.py
-│   ├── add_summary.py
-│   ├── analyze_data.py
-│   ├── app.py
-│   ├── department_analysis.py
-│   ├── export_invalid.py
 │   ├── generate_report.py
-│   ├── read_excel.py
-│   └── validate_data.py
+│   ├── add_summary.py
+│   ├── add_department_report.py
+│   ├── add_charts.py
+│   └── __init__.py
+│
+├── templates/
+│   ├── index.html
+│   └── success.html
+│
+├── data/
+├── output/
+├── uploads/
+├── web_app.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-## Setup
+## Installation
 
-From the project folder, install the dependencies:
+Clone the repository:
+
+```bash
+git clone https://github.com/zaidB04/python-internship-BB7-2026.git
+```
+
+Open the project folder:
+
+```bash
+cd "python project/Excel_Report_Automation"
+```
+
+Create virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate on Windows PowerShell:
 
 ```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
 ```
 
-## Generate the Report
+## Run Application
 
-Run the complete report workflow with one command:
-
-```powershell
-python src/app.py
+```bash
+python web_app.py
 ```
 
-The generated report is saved here:
+Open in browser:
 
 ```text
-output/employee_report.xlsx
+http://127.0.0.1:5000
 ```
 
-## Run Individual Utilities
+## How It Works
 
-These scripts can also be run separately from the project folder:
+1. Upload an employee Excel file.
+2. Flask receives the uploaded file.
+3. OpenPyXL processes employee records.
+4. Employee summary and department analysis are generated.
+5. A salary chart is added.
+6. View the dashboard and download the Excel report.
 
-```powershell
-python src/read_excel.py
-python src/validate_data.py
-python src/analyze_data.py
-python src/department_analysis.py
-python src/export_invalid.py
-```
+## Author
 
-The sample workbook is located at `data/sample/employees.xlsx`. To recreate it, run:
-
-```powershell
-python data/sample/create_sample.py
-```
+Developed as a Python Excel Automation Project.
