@@ -3,3 +3,21 @@ __pycache__/
 *.pyc
 output/
 .venv*/
+# Virtual environments
+venv/
+.venv/
+.venv314/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Generated reports
+output/*.xlsx
+
+# Environment variables
+.env

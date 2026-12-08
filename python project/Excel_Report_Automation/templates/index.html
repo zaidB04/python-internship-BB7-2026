@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excel Report Automation</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #101014;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #1b1a20;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #e85b91;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px 35px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 span {
+            color: #e85b91;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 17px;
+        }
+
+        .upload-box {
+            max-width: 650px;
+            margin: 25px auto 70px;
+            padding: 40px;
+            background: #1b1a20;
+            border: 1px solid #38343d;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .upload-box h2 {
+            margin-bottom: 15px;
+        }
+
+        .upload-box p {
+            color: #aaa;
+            margin-bottom: 25px;
+        }
+
+        .file-input {
+            display: block;
+            width: 100%;
+            padding: 35px 15px;
+            border: 2px dashed #a04468;
+            border-radius: 10px;
+            color: #ddd;
+            margin-bottom: 25px;
+        }
+
+        button {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 8px;
+            background: #a32650;
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c33b69;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">EXCEL REPORT</div>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#upload">Upload</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Automate Your <span>Excel Reports</span></h1>
+        <p>Upload your employee Excel file and generate professional reports instantly.</p>
+    </section>
+
+    <section class="upload-box" id="upload">
+        <h2>Upload Your Excel File</h2>
+        <p>Select an Excel document to generate your report.</p>
+
+     <form action="/upload" method="POST" enctype="multipart/form-data">
+        <input
+    type="file"
+    name="file"
+    class="file-input"
+    accept=".xlsx"
+    required
+   >
+            
+
+            <button type="submit">Generate Report →</button>
+        </form>
+    </section>
+
+    <footer id="about">
+        Excel Report Automation | Powered by Python
+    </footer>
+
+</body>
+</html>
